@@ -1,5 +1,10 @@
 # Changelog
 
+## [v0.2.18](https://github.com/monitoring-forge/followparser/compare/v0.2.17...v0.2.18) - 2027-01-02
+
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/followparser/pull/90
+- ci: bump the dependencies group with 2 updates by @dependabot[bot] in https://github.com/monitoring-forge/followparser/pull/89
+
 ## [v0.2.17](https://github.com/monitoring-forge/followparser/compare/v0.2.16...v0.2.17) - 2026-12-28
 
 - ci: bump the dependencies group across 1 directory with 2 updates by @dependabot[bot] in https://github.com/monitoring-forge/followparser/pull/72
